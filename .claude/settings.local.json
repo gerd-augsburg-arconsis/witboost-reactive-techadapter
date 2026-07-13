@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(find \"C:/Users/GerdAugsburg/Projekte/Java/reactive\" -type f -not -path '*/\\\\.git/*' -not -path '*/target/*' -not -path '*/build/*' | head -100)"
-    ]
-  }
-}
